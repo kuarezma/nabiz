@@ -73,3 +73,7 @@ Sources/
 tools/make_icon.swift  ikonu çizer
 build.sh               .app paketini üretir
 ```
+
+## Lisans
+
+[MIT](LICENSE)
